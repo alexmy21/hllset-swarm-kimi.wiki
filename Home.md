@@ -96,3 +96,4 @@ What we are really building is a **software-first, math-first *relational operat
 > **“We are not designing a *device*; we are writing the *API* through which any physical substrate – electrons, photons, ions, or proteins – can become a self-generating, fading-memory, destination-seeking relational computer.”**
 
 The hardware is just the **first proof that the API compiles to reality**.
+
